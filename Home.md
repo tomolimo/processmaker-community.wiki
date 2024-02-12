@@ -2,7 +2,7 @@
 
 <!-- Mirrored from wiki.processmaker.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 08 Feb 2024 08:47:10 GMT -->
 <!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
-<head>
+<head> 
 <meta charset="utf-8" />
 <meta name="keywords" content="BPM, business process management, workflow, processmaker, business, BPM Windows, BPM Linux, wiki, BPM documentation, BPM FAQ, task documentation, BPM PHP, BPM Open Source, BPM Variables, BPM Installation, BPM Programming, BPM Elements, BPM Concepts, BPM Frequently Asked Questions, BPM 3.0, BPM News, Release notes, DynaForms, BPM Community, BPM Enterprise, BPM Mobile, BPM Responsive Web Design, User Manual, BPM Resources" />
 <link rel="alternate" hreflang="en" href="index.html" />
